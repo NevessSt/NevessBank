@@ -1,0 +1,64 @@
+### Health
+GET http://localhost:5000/health
+
+### Auth: Register
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Alice",
+  "email": "alice@example.com",
+  "password": "Passw0rd!"
+}
+
+### Auth: Login
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "alice@example.com",
+  "password": "Passw0rd!"
+}
+
+### Auth: Refresh
+POST http://localhost:5000/api/auth/refresh
+Content-Type: application/json
+
+{
+  "refreshToken": "{{refreshToken}}"
+}
+
+### User: Profile
+GET http://localhost:5000/api/auth/profile
+Authorization: Bearer {{accessToken}}
+
+### Wallet: Topup
+POST http://localhost:5000/api/wallet/topup
+Content-Type: application/json
+Authorization: Bearer {{accessToken}}
+
+{
+  "amount": 1000
+}
+
+### Wallet: Transfer
+POST http://localhost:5000/api/wallet/transfer
+Content-Type: application/json
+Authorization: Bearer {{accessToken}}
+
+{
+  "toUserId": "{{toUserId}}",
+  "amount": 500
+}
+
+### Wallet: Summary
+GET http://localhost:5000/api/wallet/summary
+Authorization: Bearer {{accessToken}}
+
+### Insights: Spending Summary
+GET http://localhost:5000/api/insights/summary
+Authorization: Bearer {{accessToken}}
+
+### Insights: Suggestions
+GET http://localhost:5000/api/insights/suggestions
+Authorization: Bearer {{accessToken}}

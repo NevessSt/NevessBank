@@ -1,0 +1,25 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Users\\pc\\Desktop\\Nevess Bank\\logs\\.528d22b4da64d49261ab264782c3c90015fd7922-audit.json",
+    "files": [
+        {
+            "date": 1760975082265,
+            "name": "C:\\Users\\pc\\Desktop\\Nevess Bank\\logs\\combined-2025-10-20.log",
+            "hash": "00ab03fcc311c7a7dfdcf400daaa9ae25d9a17d4afcc0f1f547dc1ff96672ed1"
+        },
+        {
+            "date": 1761028718764,
+            "name": "C:\\Users\\pc\\Desktop\\Nevess Bank\\logs\\combined-2025-10-21.log",
+            "hash": "149fc26f5fd3f8c40785da0c0cef2490ccad9259987b8a7b4fb77fcec551b649"
+        },
+        {
+            "date": 1761124962165,
+            "name": "C:\\Users\\pc\\Desktop\\Nevess Bank\\logs\\combined-2025-10-22.log",
+            "hash": "6879a280a029200068440e073db693fa90c1affe43801aae8d40ebd9c5fd8f71"
+        }
+    ],
+    "hashType": "sha256"
+}
